@@ -2,3 +2,5 @@
 target/
 .gdb_history
 inputs/
+build/
+compile_commands.json
